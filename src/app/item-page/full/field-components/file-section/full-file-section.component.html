@@ -13,7 +13,7 @@
           <div class="col-3">
             <ds-thumbnail [thumbnail]="(file.thumbnail | async)?.payload"></ds-thumbnail>
           </div>
-          <div class="col-7">
+          <div class="col-9">
             <dl class="row">
               <dt class="col-md-4">
                 {{ "item.page.filesection.name" | translate }}
@@ -38,13 +38,12 @@
               </dd>
               }
             </dl>
-          </div>
-          <div class="col-2">
-            <ds-file-download-link [showIcon]="true" [bitstream]="file" [item]="item" cssClasses="btn btn-outline-primary btn-download">
-              <span class="d-none d-md-inline">
-                {{ "item.page.filesection.download" | translate }}
-              </span>
-            </ds-file-download-link>
+            <a [href]="getViewerUrl(file)"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-sm btn-outline-primary mt-2">
+              View
+            </a>
           </div>
         </div>
         }
@@ -67,7 +66,7 @@
           <div class="col-3">
             <ds-thumbnail [thumbnail]="(file.thumbnail | async)?.payload"></ds-thumbnail>
           </div>
-          <div class="col-7">
+          <div class="col-9">
             <dl class="row">
               <dt class="col-md-4">
                 {{ "item.page.filesection.name" | translate }}
@@ -90,13 +89,6 @@
                 {{ file.firstMetadataValue("dc.description") }}
               </dd>
             </dl>
-          </div>
-          <div class="col-2">
-            <ds-file-download-link [showIcon]="true" [bitstream]="file" [item]="item" cssClasses="btn btn-outline-primary btn-download">
-              <span class="d-none d-md-inline">
-                {{ "item.page.filesection.download" | translate }}
-              </span>
-            </ds-file-download-link>
           </div>
         </div>
         }

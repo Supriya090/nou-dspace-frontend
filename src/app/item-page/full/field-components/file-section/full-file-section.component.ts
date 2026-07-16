@@ -148,4 +148,9 @@ export class FullFileSectionComponent extends FileSectionComponent implements On
     this.paginationService.clearPagination(this.licenseOptions.id);
   }
 
+  getViewerUrl(file: Bitstream): string {
+    const contentUrl = file?._links?.content?.href;
+    return `/assets/pdfjs/web/viewer.html?file=${encodeURIComponent(contentUrl)}`;
+  }
+
 }

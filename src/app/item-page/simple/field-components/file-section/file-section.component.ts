@@ -122,4 +122,9 @@ export class FileSectionComponent implements OnInit {
       }
     });
   }
+
+  getViewerUrl(file: Bitstream): string {
+    const contentUrl = file?._links?.content?.href;
+    return `/assets/pdfjs/web/viewer.html?file=${encodeURIComponent(contentUrl)}`;
+  }
 }

@@ -1,5 +1,11 @@
+ui:
+  ssl: false
+  host: 0.0.0.0
+  port: 4000
+  nameSpace: /
+
 rest:
   ssl: true
-  host: sandbox.dspace.org
+  host: courage-appears-albuquerque-petition.trycloudflare.com
   port: 443
   nameSpace: /server

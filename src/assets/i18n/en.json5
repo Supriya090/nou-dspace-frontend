@@ -1433,7 +1433,7 @@
 
   "community.browse.logo": "Browse for a community logo",
 
-  "community.subcoms-cols.breadcrumbs": "Subcommunities and Collections",
+  "community.subcoms-cols.breadcrumbs": "Browse Faculties",
 
   "community.create.breadcrumbs": "Create Community",
 
@@ -1601,7 +1601,7 @@
 
   "community.page.options": "Options",
 
-  "community.all-lists.head": "Subcommunities and Collections",
+  "community.all-lists.head": "Browse Faculties",
 
   "community.search.breadcrumbs": "Search",
 
@@ -1609,7 +1609,7 @@
 
   "community.sub-collection-list.head": "Collections in this community",
 
-  "community.sub-community-list.head": "Communities in this Community",
+  "community.sub-community-list.head": "Faculty Communities",
 
   "cookies.consent.accept-all": "Accept all",
 
@@ -2209,7 +2209,7 @@
 
   "home.title": "Home",
 
-  "home.top-level-communities.head": "Communities in DSpace",
+  "home.top-level-communities.head": "Browse Repository",
 
   "home.top-level-communities.help": "Select a community to browse its collections.",
 
@@ -3455,7 +3455,7 @@
 
   "menu.section.browse_community_by_title": "By Title",
 
-  "menu.section.browse_global": "All of DSpace",
+  "menu.section.browse_global": "Browse Theses",
 
   "menu.section.browse_global_by_author": "By Author",
 
@@ -3691,7 +3691,7 @@
 
   "notification.suggestion.please": "Please",
 
-  "nav.browse.header": "All of DSpace",
+  "nav.browse.header": "Browse Theses",
 
   "nav.community-browse.header": "By Community",
 
@@ -4429,9 +4429,9 @@
 
   "repository.image.logo": "Repository logo",
 
-  "repository.title": "DSpace Repository",
+  "repository.title": "Nepal Open University Thesis Repository",
 
-  "repository.title.prefix": "DSpace Repository :: ",
+  "repository.title.prefix": "Nepal Open University Thesis Repository :: ",
 
   "resource-policies.add.button": "Add",
 

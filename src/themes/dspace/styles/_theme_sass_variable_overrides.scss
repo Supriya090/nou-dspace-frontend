@@ -45,14 +45,14 @@ $font-family-sans-serif: 'Nunito', -apple-system, BlinkMacSystemFont, "Segoe UI"
 //$cyan:    #17a2b8 !default;
 
 // Override semantic colors here
-$primary:   #43515f;  // Gray
-$secondary: #495057;  // As Bootstrap $gray-700
-$success:   #92c642;  // Lime
-$info:      #1e6f90;  // Light blue
-$warning:   #ec9433;  // Orange
-$danger:    #cf4444;  // Red
-$light:     #f8f9fa;  // As Bootstrap $gray-100
-$dark:      #43515f;  // Dark blue
+$primary:   #00A7D8;  // logo cyan-blue
+$secondary: #C62828;  // logo red
+$success:   #2E7D32;
+$info:      #0077A3;
+$warning:   #F2A900;
+$danger:    #C62828;
+$light:     #F7FBFD;
+$dark:      #1F2933;
 
 // Add new semantic colors here (you don't need to add existing semantic colors)
 $theme-custom-semantic-colors: (
@@ -64,10 +64,13 @@ $min-contrast-ratio: 2.06 !default;
 
 $body-color: #343a40;       // As Bootstrap $gray-800
 
-$link-color: #1e6f90;       // Blue green, as DSpace $info
+// $link-color: #1e6f90;       // Blue green, as DSpace $info
+$link-color: #0077A3;
 $link-decoration: none;
-$link-hover-color: darken($link-color, 15%);
+// $link-hover-color: darken($link-color, 15%);
+$link-hover-color: darken($link-color, 12%);
 $link-hover-decoration: underline;
+
 
 $table-accent-bg: #f8f9fa;  // As Bootstrap $gray-100
 $table-hover-bg: #ced4da;   // As Bootstrap $gray-400
@@ -77,8 +80,14 @@ $navbar-dark-color: #fff;
 
 /*** CUSTOM DSPACE VARIABLES ***/
 
-$ds-home-news-link-color: #D2FC93;
-$ds-header-navbar-border-bottom-color: #92c642;
+// $ds-home-news-link-color: #D2FC93;
+// $ds-header-navbar-border-bottom-color: #92c642;
 
-$ds-breadcrumb-link-color: #154E66 !default;
-$ds-breadcrumb-link-active-color: #040D11 !default;
+$ds-home-news-link-color: #FFFFFF;
+$ds-header-navbar-border-bottom-color: #C62828;
+
+// $ds-breadcrumb-link-color: #154E66 !default;
+// $ds-breadcrumb-link-active-color: #040D11 !default;
+
+$ds-breadcrumb-link-color: #0077A3;
+$ds-breadcrumb-link-active-color: #1F2933;
